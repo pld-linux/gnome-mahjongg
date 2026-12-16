@@ -2,18 +2,18 @@
 Summary:	GNOME Mahjongg
 Summary(pl.UTF-8):	Mahjongg dla GNOME
 Name:		gnome-mahjongg
-Version:	49.2
+Version:	51.2
 Release:	1
 License:	GPL v2+
 Group:		X11/Applications/Games
-Source0:	https://download.gnome.org/sources/gnome-mahjongg/49/%{name}-%{version}.tar.xz
-# Source0-md5:	f684f6ab83f8f0f3d826ac3f18089636
+Source0:	https://download.gnome.org/sources/gnome-mahjongg/51/%{name}-%{version}.tar.xz
+# Source0-md5:	fbbf5803c277de84815306e3dcc297ce
 URL:		https://apps.gnome.org/Mahjongg/
 BuildRequires:	AppStream
 BuildRequires:	gettext-tools
 BuildRequires:	glib2-devel >= 1:2.72.0
-BuildRequires:	gtk4-devel >= 4.20.0
-BuildRequires:	libadwaita-devel >= 1.8
+BuildRequires:	gtk4-devel >= 4.22.0
+BuildRequires:	libadwaita-devel >= 1.9.0
 BuildRequires:	librsvg-devel >= 1:2.46.0
 BuildRequires:	meson >= 0.59.0
 BuildRequires:	ninja >= 1.5
@@ -21,17 +21,17 @@ BuildRequires:	pkgconfig
 BuildRequires:	rpmbuild(macros) >= 2.042
 BuildRequires:	tar >= 1:1.22
 BuildRequires:	vala >= 2:0.24.0
-BuildRequires:	vala-libadwaita >= 1.8
+BuildRequires:	vala-libadwaita >= 1.9.0
 BuildRequires:	vala-librsvg >= 1:2.46.0
 BuildRequires:	xz
 BuildRequires:	yelp-tools
 Requires(post,postun):	gtk-update-icon-cache
 Requires(post,postun):	glib2 >= 1:2.72.0
-Requires:	glib2 >= 1:2.72.0
-Requires:	gtk4 >= 4.20.0
+Requires:	glib2%{?_isa} >= 1:2.72.0
+Requires:	gtk4%{?_isa} >= 4.22.0
 Requires:	hicolor-icon-theme
-Requires:	libadwaita >= 1.8
-Requires:	librsvg >= 1:2.46.0
+Requires:	libadwaita%{?_isa} >= 1.9.0
+Requires:	librsvg%{?_isa} >= 1:2.46.0
 Provides:	gnome-games-mahjongg = 1:%{version}-%{release}
 Obsoletes:	gnome-games-mahjongg < 1:3.8.0
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
